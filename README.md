@@ -12,7 +12,7 @@ My current project is a full-stack barbershop booking SaaS, built with:
 - **PostgreSQL** · **Prisma** · **Upstash Redis**
 - Role-based access, manager dashboard, public booking calendar, rate-limited API
 
-I document progress regularly on [LinkedIn](https://www.linkedin.com/in/matthewpollarduk).
+I document progress regularly on [LinkedIn](https://www.linkedin.com/in/matthewpoll/).
 
 ---
 
@@ -30,4 +30,4 @@ I document progress regularly on [LinkedIn](https://www.linkedin.com/in/matthewp
 
 I'm actively looking for junior/mid-level software engineering roles. Hybrid or remote preferred.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/matthewpollarduk)**
+**[Connect on LinkedIn](https://www.linkedin.com/in/matthewpoll/)**
