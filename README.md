@@ -1,6 +1,6 @@
 Software engineer based in Derby, UK. I build full-stack web applications with a focus on TypeScript, React, and Node.js.
 
-Transitioned into software engineering through commercial work across fintech, SaaS, and insurtech — building features for Unify Giving's donation platform and DroneCloud's enterprise drone ops SaaS, and contributing to Percayso Inform's React/TypeScript component library and Express.js API, for a platform processing millions of insurance quotes for clients including AA, Hiscox, and Markel.
+Pivoted into software engineering in 2023, bringing eight years of freelance WordPress and WooCommerce development with me. Since then I've gained commercial experience across fintech, SaaS, and insurtech — building features for Unify Giving's donation platform and DroneCloud's enterprise drone ops SaaS, before joining Percayso Inform, where I contributed to a React/TypeScript component library and Express.js API for a platform processing millions of insurance quotes for clients including AA, Hiscox, and Markel.
 
 ---
 
