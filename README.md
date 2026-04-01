@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Matthew Pollard
 
-<!--
-**MatthewPollardUK/MatthewPollardUK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer based in Derby, UK. I build full-stack web applications with a focus on TypeScript, React, and Node.js.
 
-Here are some ideas to get you started:
+Transitioned into software engineering through commercial work across fintech, SaaS, and insurtech — building features for Unify Giving's donation platform and DroneCloud's enterprise drone ops SaaS, and contributing to Percayso Inform's React/TypeScript component library and Express.js API, for a platform processing millions of insurance quotes for clients including AA, Hiscox, and Markel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Schedule My Chair
+
+My current project is a full-stack barbershop booking SaaS, built with:
+
+- **Next.js** (App Router) · **TypeScript** · **React**
+- **PostgreSQL** · **Prisma** · **Upstash Redis**
+- Role-based access, manager dashboard, public booking calendar, rate-limited API
+
+I document progress regularly on [LinkedIn](https://www.linkedin.com/in/matthewpollarduk).
+
+---
+
+## Tech stack
+
+**Languages:** TypeScript · JavaScript · SQL  
+**Frontend:** React · Next.js · Tailwind CSS  
+**Backend:** Node.js · Express · REST APIs  
+**Database:** PostgreSQL · Prisma  
+**Tools:** Git · Zod · Redis
+
+---
+
+## Open to work
+
+I'm actively looking for junior/mid-level software engineering roles. Hybrid or remote preferred.
+
+**[Connect on LinkedIn](https://www.linkedin.com/in/matthewpollarduk)**
